@@ -1,8 +1,8 @@
 import QtQuick 2.4
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
-import Ubuntu.Components.Pickers 1.3
-import Ubuntu.Layouts 1.0
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
+import Lomiri.Components.Pickers 1.3
+import Lomiri.Layouts 1.0
 
 import U1db 1.0 as U1db
 
@@ -483,7 +483,7 @@ Page {
         id: addButton
         objectName: "Add"
         text: i18n.tr("Add")
-        color: UbuntuColors.orange
+        color: LomiriColors.orange
         width: units.gu(12)
         onClicked: {
             PopupUtils.open(confirmAddPeopleDialog)

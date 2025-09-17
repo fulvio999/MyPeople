@@ -1,6 +1,6 @@
 import QtQuick 2.4
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
 
 /* to replace the 'incomplete' QML API U1db with the low-level QtQuick API */
 import QtQuick.LocalStorage 2.0
@@ -28,7 +28,7 @@ Dialog {
         {
             importButton.enabled = false
             importOperationResult.text =  i18n.tr("No contacts found (First installation ?)")
-            importOperationResult.color = UbuntuColors.green
+            importOperationResult.color = LomiriColors.green
         }else{
              importButton.enabled = true
              importOperationResult.text = ""
@@ -74,7 +74,7 @@ Dialog {
                     Button {
                         id: closeButton
                         text:  i18n.tr("Close")
-                        //color: UbuntuColors.orange
+                        //color: LomiriColors.orange
                         onClicked: PopupUtils.close(fileBrowserDialog)
                     }
 

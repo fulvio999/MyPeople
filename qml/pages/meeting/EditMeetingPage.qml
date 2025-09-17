@@ -1,8 +1,8 @@
 import QtQuick 2.4
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
-import Ubuntu.Components.Pickers 1.3
-import Ubuntu.Layouts 1.0
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
+import Lomiri.Components.Pickers 1.3
+import Lomiri.Layouts 1.0
 
 /* replace the 'incomplete' QML API U1db with the low-level QtQuick API */
 import QtQuick.LocalStorage 2.0
@@ -123,7 +123,7 @@ Page{
                       height: units.gu(3)
                       width: units.gu(9)
                       text: i18n.tr("Change")
-                      color: UbuntuColors.green
+                      color: LomiriColors.green
                       onClicked: {
                            meetingStatusToSave = i18n.tr("SCHEDULED");
                            meetingStatusLabel.text = meetingStatusLabel.text.replace(i18n.tr("ARCHIVED"),i18n.tr("SCHEDULED"))
@@ -465,7 +465,7 @@ Page{
         id: saveButton
         objectName: "update"
         text: i18n.tr("Update")
-        color: UbuntuColors.orange
+        color: LomiriColors.orange
         width: units.gu(18)
         onClicked: {
               /* check for chosen date: if the meeting is "SCHEDULED" and user choose a date lower than now,

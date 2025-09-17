@@ -1,7 +1,7 @@
 import QtQuick 2.4
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
-//import Ubuntu.Components.ListItems 1.3 as ListItem
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
+//import Lomiri.Components.ListItems 1.3 as ListItem
 import Fileutils 1.0
 import QtQuick.LocalStorage 2.0
 
@@ -58,7 +58,7 @@ Dialog {
                         id: exportButton
                         width: units.gu(12)
                         text:  i18n.tr("Export")
-                        color: UbuntuColors.red
+                        color: LomiriColors.red
                         onClicked: {
                             var exportFileName = "file://" + Fileutils.getHomePath() + root.fileSavingPath;
                             var exportFilePath = root.fileSavingPath;
@@ -73,7 +73,7 @@ Dialog {
 
                             if(!exportContactsCheckBox.checked && !exportMeetingsCheckBox.checked){
 
-                                operationResult.color = UbuntuColors.red
+                                operationResult.color = LomiriColors.red
                                 operationResult.text = i18n.tr("Please, select an option");
 
                             }else{
@@ -90,7 +90,7 @@ Dialog {
                                    Fileutils.write(meetingFileName, csvMeetingToExport);
                                 }
 
-                                operationResult.color = UbuntuColors.green
+                                operationResult.color = LomiriColors.green
                                 operationResult.text = i18n.tr("OK, saved as: ")+ "MyPeople-"+todayDate;
                                 closeButton.enabled = true
                             }
