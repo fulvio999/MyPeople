@@ -1,6 +1,6 @@
 import QtQuick 2.4
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
 import QtQuick.LocalStorage 2.0
 
 import "../js/storage.js" as Storage
@@ -59,13 +59,13 @@ Dialog {
                         id: deleteButton
                         width: units.gu(12)
                         text:  i18n.tr("Delete")
-                        color: UbuntuColors.red
+                        color: LomiriColors.red
                         onClicked: {
                             loadingPageActivity.running = true
 
                             if(!deleteContactsCheckBox.checked && !deleteMeetingsCheckBox.checked){
 
-                                deleteOperationResult.color = UbuntuColors.red
+                                deleteOperationResult.color = LomiriColors.red
                                 deleteOperationResult.text = i18n.tr("Please, select an option");
 
                             }else{
@@ -81,7 +81,7 @@ Dialog {
                                   deletedMeeting = Storage.deleteAllMeeting();
                                 }
 
-                                deleteOperationResult.color = UbuntuColors.green
+                                deleteOperationResult.color = LomiriColors.green
                                 deleteOperationResult.text = i18n.tr("Deletion executed successfully")+"<br>"+ i18n.tr("Deleted")+" "+deletedPeople+ " "+ i18n.tr("pepole and")+" "+deletedMeeting +" "+ i18n.tr("meetings")
                                 closeButton.enabled = true
                                 /* blank flag that notify previously data import form version 1.0 and 1.2

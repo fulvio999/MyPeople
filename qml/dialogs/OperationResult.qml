@@ -1,6 +1,6 @@
 import QtQuick 2.4
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
 
 
 /* Generic Dialog to notify an operation executed successfully */
@@ -10,7 +10,7 @@ Dialog {
 
     Label{
          text: i18n.tr("Operation executed successfully")
-         color: UbuntuColors.green
+         color: LomiriColors.green
     }
 
     Button {

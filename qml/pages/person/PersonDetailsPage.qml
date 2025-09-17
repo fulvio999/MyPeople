@@ -1,8 +1,8 @@
 import QtQuick 2.4
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
-import Ubuntu.Components.Pickers 1.3
-import Ubuntu.Layouts 1.0
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
+import Lomiri.Components.Pickers 1.3
+import Lomiri.Layouts 1.0
 import U1db 1.0 as U1db
 
 /* replace the 'incomplete' QML API U1db with the low-level QtQuick API */
@@ -533,7 +533,7 @@ Page{
             objectName: "Update"
             text: i18n.tr("Update")
             width: units.gu(12)
-            color: UbuntuColors.red
+            color: LomiriColors.red
             onClicked: {
                 PopupUtils.open(confirmUpdateDialog,updateButton,{text: i18n.tr("Confirm the update ?")})
             }

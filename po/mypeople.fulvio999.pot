@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mypeople.fulvio999\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-04-20 17:29+0000\n"
+"POT-Creation-Date: 2025-09-17 18:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,58 +17,59 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#: ../qml/dialogs/ConfirmDeletePeople.qml:13
 #: ../qml/dialogs/ConfirmInsertMeeting.qml:14
 #: ../qml/dialogs/ConfirmInsertPeople.qml:15
-#: ../qml/dialogs/ConfirmDeletePeople.qml:13
 #: ../qml/dialogs/ConfirmUpdatePeople.qml:13
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:45
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:89
+#: ../qml/pages/common/ConfigurationPage.qml:54
 #: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:46
 #: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:98
+#: ../qml/pages/meeting/EditMeetingPage.qml:405
 #: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:43
 #: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:95
-#: ../qml/pages/meeting/EditMeetingPage.qml:405
-#: ../qml/pages/common/ConfigurationPage.qml:54
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:45
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:89
 msgid "Confirmation"
-msgstr ""
-
-#: ../qml/dialogs/ConfirmInsertMeeting.qml:18
-#: ../qml/dialogs/OperationResult.qml:17 ../qml/utils/DataBaseEraser.qml:54
-#: ../qml/utils/DatabaseExporter.qml:53 ../qml/utils/DatabaseImporter.qml:76
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:56
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:112
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:57
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:121
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:58
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:117
-#: ../qml/pages/common/ProductNewFeatures.qml:59
-#: ../qml/pages/common/AboutProduct.qml:32
-msgid "Close"
-msgstr ""
-
-#: ../qml/dialogs/ConfirmInsertMeeting.qml:23
-#: ../qml/dialogs/ConfirmDeletePeople.qml:23
-#: ../qml/dialogs/ConfirmUpdatePeople.qml:22
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:70
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:130
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:71
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:139
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:71
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:130
-#: ../qml/pages/meeting/EditMeetingPage.qml:416
-#: ../qml/pages/common/ConfigurationPage.qml:72
-msgid "Execute"
-msgstr ""
-
-#: ../qml/dialogs/ConfirmInsertPeople.qml:16
-msgid "Save this person ?"
 msgstr ""
 
 #: ../qml/dialogs/ConfirmDeletePeople.qml:18
 #: ../qml/dialogs/ConfirmUpdatePeople.qml:17
-#: ../qml/pages/meeting/EditMeetingPage.qml:411
 #: ../qml/pages/common/ConfigurationPage.qml:66
+#: ../qml/pages/meeting/EditMeetingPage.qml:411
 msgid "Cancel"
+msgstr ""
+
+#: ../qml/dialogs/ConfirmDeletePeople.qml:23
+#: ../qml/dialogs/ConfirmInsertMeeting.qml:23
+#: ../qml/dialogs/ConfirmUpdatePeople.qml:22
+#: ../qml/pages/common/ConfigurationPage.qml:72
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:71
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:139
+#: ../qml/pages/meeting/EditMeetingPage.qml:416
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:71
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:130
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:70
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:130
+msgid "Execute"
+msgstr ""
+
+#: ../qml/dialogs/ConfirmInsertMeeting.qml:18
+#: ../qml/dialogs/OperationResult.qml:17
+#: ../qml/pages/common/AboutProduct.qml:32
+#: ../qml/pages/common/ProductNewFeatures.qml:59
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:57
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:121
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:58
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:117
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:56
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:112
+#: ../qml/utils/DataBaseEraser.qml:54 ../qml/utils/DatabaseExporter.qml:53
+#: ../qml/utils/DatabaseImporter.qml:76
+msgid "Close"
+msgstr ""
+
+#: ../qml/dialogs/ConfirmInsertPeople.qml:16
+msgid "Save this person ?"
 msgstr ""
 
 #: ../qml/dialogs/OperationResult.qml:9
@@ -76,340 +77,13 @@ msgid "Operation Result"
 msgstr ""
 
 #: ../qml/dialogs/OperationResult.qml:12
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:77
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:137
 #: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:86
 #: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:154
 #: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:81
 #: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:138
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:77
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:137
 msgid "Operation executed successfully"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:14
-msgid "Select item type(s) to remove"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:14
-msgid "(there is NO restore)"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:26 ../qml/utils/DatabaseExporter.qml:30
-msgid "People"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:39 ../qml/utils/DatabaseExporter.qml:38
-msgid "Meetings"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:61
-#: ../qml/pages/person/PersonDetailsPage.qml:545
-#: ../qml/pages/person/PeopleListPage.qml:55
-#: ../qml/pages/common/ConfigurationPage.qml:234
-msgid "Delete"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:69 ../qml/utils/DatabaseExporter.qml:77
-msgid "Please, select an option"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:85
-msgid "Deletion executed successfully"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:85
-msgid "Deleted"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:85
-msgid "pepole and"
-msgstr ""
-
-#: ../qml/utils/DataBaseEraser.qml:85
-msgid "meetings"
-msgstr ""
-
-#: ../qml/utils/DatabaseExporter.qml:17
-msgid "Export as CSV file"
-msgstr ""
-
-#: ../qml/utils/DatabaseExporter.qml:18
-msgid "to"
-msgstr ""
-
-#: ../qml/utils/DatabaseExporter.qml:60
-msgid "Export"
-msgstr ""
-
-#: ../qml/utils/DatabaseExporter.qml:94
-msgid "OK, saved as: "
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:16
-msgid "To import data from old versions 1.0 and 1.1 visit"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:30
-msgid "No contacts found (First installation ?)"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:37
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:332
-#: ../qml/pages/meeting/EditMeetingPage.qml:374
-#: ../qml/pages/person/AddPersonPage.qml:455
-#: ../qml/pages/person/PersonDetailsPage.qml:494
-msgid "Note"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:37
-msgid "an import was already done"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:37
-msgid "If redone you can have duplicated"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:47
-msgid "<a href=\"%1\">http://iutility.blogspot.it/2016/11/MyPeople.html</a>"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:61 ../qml/utils/DatabaseImporter.qml:66
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:249
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:254
-msgid "Found"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:61 ../qml/utils/DatabaseImporter.qml:66
-msgid "Contact(s) from"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:83
-#: ../qml/pages/person/PeopleListPage.qml:63
-msgid "Import"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:133
-msgid "OK, succesfully imported"
-msgstr ""
-
-#: ../qml/utils/DatabaseImporter.qml:133
-msgid "contacts"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:27
-msgid "Search meetings with anyone"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:129
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:134
-#: ../qml/pages/common/ConfigurationPage.qml:137
-msgid "From"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:169
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:173
-#: ../qml/pages/common/ConfigurationPage.qml:175
-msgid "To"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:193
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:197
-#: ../qml/pages/common/ConfigurationPage.qml:201
-msgid "Scheduled"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:193
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:197
-#: ../qml/pages/common/ConfigurationPage.qml:201
-msgid "meetings to participate"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:194
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:198
-#: ../qml/pages/common/ConfigurationPage.qml:77
-#: ../qml/pages/common/ConfigurationPage.qml:202
-msgid "Archived"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:194
-#: ../qml/pages/common/ConfigurationPage.qml:202
-msgid "participated old meetings"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:200
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:196
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:204
-#: ../qml/pages/common/ConfigurationPage.qml:208
-msgid "Status"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:231
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:237
-msgid "Search"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:249
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:254
-msgid "meeting(s) (in chronological order)"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingPage.qml:27
-msgid "Today Meeting"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:47
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:48
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:45
-msgid "Delete selected Meeting ?"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:95
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:104
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:101
-msgid "Mark as 'ARCHIVED' and leave it in the database ?"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:96
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:105
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:102
-msgid "(if you archive a meeting you can reuse it"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:97
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:106
-msgid "in the future simply updating it)"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:175
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:192
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:172
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:80
-#: ../qml/pages/meeting/EditMeetingPage.qml:140
-#: ../qml/pages/person/AddPersonPage.qml:77
-#: ../qml/pages/person/PersonDetailsPage.qml:94
-msgid "Name"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:175
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:192
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:172
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:118
-#: ../qml/pages/meeting/EditMeetingPage.qml:170
-#: ../qml/pages/person/AddPersonPage.qml:107
-#: ../qml/pages/person/PersonDetailsPage.qml:132
-msgid "Surname"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:180
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:197
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:177
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:209
-#: ../qml/pages/meeting/EditMeetingPage.qml:266
-msgid "Date"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:180
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:197
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:177
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:277
-#: ../qml/pages/meeting/EditMeetingPage.qml:320
-msgid "Time"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:185
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:202
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:182
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:179
-#: ../qml/pages/meeting/EditMeetingPage.qml:234
-msgid "Place"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:190
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:207
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:187
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:149
-#: ../qml/pages/meeting/EditMeetingPage.qml:202
-msgid "Subject"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:203
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:284
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:221
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:300
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:136
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:201
-#: ../qml/pages/meeting/EditMeetingPage.qml:57
-#: ../qml/pages/meeting/EditMeetingPage.qml:129
-#: ../qml/pages/common/ConfigurationPage.qml:78
-msgid "ARCHIVED"
-msgstr ""
-
-#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:204
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:222
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:202
-msgid "(EXPIRED)"
-msgstr ""
-
-#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:213
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:193
-msgid "Meeting status"
-msgstr ""
-
-#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:103
-msgid "in the future simply updating the date)"
-msgstr ""
-
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:37
-msgid "Create a meeting"
-msgstr ""
-
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:362
-msgid "Save"
-msgstr ""
-
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:368
-#: ../qml/pages/meeting/EditMeetingPage.qml:475
-msgid "Can't schedule to a passed date"
-msgstr ""
-
-#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:372
-msgid "Save the new meeting ?"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:40
-msgid "Search meeting with"
-msgstr ""
-
-#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:198
-msgid "participated meetings"
-msgstr ""
-
-#: ../qml/pages/meeting/EditMeetingPage.qml:44
-msgid "Edit meeting"
-msgstr ""
-
-#: ../qml/pages/meeting/EditMeetingPage.qml:50
-msgid "EXPIRED"
-msgstr ""
-
-#: ../qml/pages/meeting/EditMeetingPage.qml:59
-#: ../qml/pages/meeting/EditMeetingPage.qml:62
-#: ../qml/pages/meeting/EditMeetingPage.qml:128
-#: ../qml/pages/meeting/EditMeetingPage.qml:129
-#: ../qml/pages/common/ConfigurationPage.qml:75
-msgid "SCHEDULED"
-msgstr ""
-
-#: ../qml/pages/meeting/EditMeetingPage.qml:125
-msgid "Change"
-msgstr ""
-
-#: ../qml/pages/meeting/EditMeetingPage.qml:467
-#: ../qml/pages/person/PersonDetailsPage.qml:534
-msgid "Update"
-msgstr ""
-
-#: ../qml/pages/meeting/EditMeetingPage.qml:479
-msgid "Update the meeting ?"
 msgstr ""
 
 #: ../qml/pages/birthday/TodayBirthdayPage.qml:24
@@ -429,122 +103,6 @@ msgstr ""
 #: ../qml/pages/birthday/TodayBirthdayPage.qml:123
 #: ../qml/pages/person/PeopleListDelegate.qml:102
 msgid "mail"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:28
-msgid "Add new person"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:136
-#: ../qml/pages/person/PersonDetailsPage.qml:162
-msgid "Job"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:165
-#: ../qml/pages/person/PersonDetailsPage.qml:192
-msgid "Birthday"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:221
-#: ../qml/pages/person/PersonDetailsPage.qml:249
-msgid "Tax code"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:250
-#: ../qml/pages/person/PersonDetailsPage.qml:280
-msgid "Vat code"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:279
-#: ../qml/pages/person/PersonDetailsPage.qml:310
-msgid "Address"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:308
-#: ../qml/pages/person/PersonDetailsPage.qml:341
-msgid "Phone"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:338
-#: ../qml/pages/person/PersonDetailsPage.qml:372
-msgid "Mobile"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:368
-#: ../qml/pages/person/PersonDetailsPage.qml:403
-msgid "Email"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:397
-#: ../qml/pages/person/PersonDetailsPage.qml:433
-msgid "Skype"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:426
-#: ../qml/pages/person/PersonDetailsPage.qml:463
-msgid "Telegram"
-msgstr ""
-
-#: ../qml/pages/person/AddPersonPage.qml:485
-#: ../qml/pages/person/PeopleListPage.qml:47
-msgid "Add"
-msgstr ""
-
-#: ../qml/pages/person/PersonDetailsPage.qml:46
-msgid "Person details"
-msgstr ""
-
-#: ../qml/pages/person/PersonDetailsPage.qml:538
-msgid "Confirm the update ?"
-msgstr ""
-
-#: ../qml/pages/person/PersonDetailsPage.qml:548
-msgid "Delete person AND his meetings ?"
-msgstr ""
-
-#: ../qml/pages/person/PeopleListPage.qml:36
-msgid "Help"
-msgstr ""
-
-#: ../qml/pages/person/PeopleListPage.qml:71
-msgid "Export as CSV"
-msgstr ""
-
-#: ../qml/pages/person/PeopleListPage.qml:80
-msgid "Settings"
-msgstr ""
-
-#: ../qml/pages/person/PeopleListPage.qml:158
-msgid "Filter by surname"
-msgstr ""
-
-#: ../qml/pages/person/PeopleListPage.qml:190
-msgid "Total people found"
-msgstr ""
-
-#: ../qml/pages/person/PeopleListPage.qml:202
-msgid "Global Agenda Meetings"
-msgstr ""
-
-#: ../qml/pages/person/PeopleListPage.qml:246
-#: ../qml/pages/person/PeopleListPage.qml:269
-msgid "Today"
-msgstr ""
-
-#: ../qml/pages/common/ProductNewFeatures.qml:12
-msgid "What's new in this version"
-msgstr ""
-
-#: ../qml/pages/common/ProductNewFeatures.qml:21
-msgid "Support for Dark theme"
-msgstr ""
-
-#: ../qml/pages/common/ProductNewFeatures.qml:21
-msgid "French translation"
-msgstr ""
-
-#: ../qml/pages/common/ProductNewFeatures.qml:30
-msgid "Don't show again"
 msgstr ""
 
 #: ../qml/pages/common/AboutProduct.qml:10
@@ -625,6 +183,33 @@ msgstr ""
 msgid "Remove meetings in the range (no restore) ?"
 msgstr ""
 
+#: ../qml/pages/common/ConfigurationPage.qml:75
+#: ../qml/pages/meeting/EditMeetingPage.qml:59
+#: ../qml/pages/meeting/EditMeetingPage.qml:62
+#: ../qml/pages/meeting/EditMeetingPage.qml:128
+#: ../qml/pages/meeting/EditMeetingPage.qml:129
+msgid "SCHEDULED"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:77
+#: ../qml/pages/common/ConfigurationPage.qml:202
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:194
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:198
+msgid "Archived"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:78
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:221
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:300
+#: ../qml/pages/meeting/EditMeetingPage.qml:57
+#: ../qml/pages/meeting/EditMeetingPage.qml:129
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:136
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:201
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:203
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:284
+msgid "ARCHIVED"
+msgstr ""
+
 #: ../qml/pages/common/ConfigurationPage.qml:83
 msgid "Done, deleted"
 msgstr ""
@@ -635,6 +220,422 @@ msgstr ""
 
 #: ../qml/pages/common/ConfigurationPage.qml:99
 msgid "MAINTENANCE: delete old meetings"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:137
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:129
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:134
+msgid "From"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:175
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:169
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:173
+msgid "To"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:201
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:193
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:197
+msgid "Scheduled"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:201
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:193
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:197
+msgid "meetings to participate"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:202
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:194
+msgid "participated old meetings"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:208
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:200
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:204
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:196
+msgid "Status"
+msgstr ""
+
+#: ../qml/pages/common/ConfigurationPage.qml:234
+#: ../qml/pages/person/PeopleListPage.qml:55
+#: ../qml/pages/person/PersonDetailsPage.qml:545
+#: ../qml/utils/DataBaseEraser.qml:61
+msgid "Delete"
+msgstr ""
+
+#: ../qml/pages/common/ProductNewFeatures.qml:12
+msgid "What's new in this version"
+msgstr ""
+
+#: ../qml/pages/common/ProductNewFeatures.qml:21
+msgid "Support for Dark theme"
+msgstr ""
+
+#: ../qml/pages/common/ProductNewFeatures.qml:21
+msgid "French translation"
+msgstr ""
+
+#: ../qml/pages/common/ProductNewFeatures.qml:30
+msgid "Don't show again"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:48
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:45
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:47
+msgid "Delete selected Meeting ?"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:104
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:101
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:95
+msgid "Mark as 'ARCHIVED' and leave it in the database ?"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:105
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:102
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:96
+msgid "(if you archive a meeting you can reuse it"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:106
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:97
+msgid "in the future simply updating it)"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:192
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:80
+#: ../qml/pages/meeting/EditMeetingPage.qml:140
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:172
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:175
+#: ../qml/pages/person/AddPersonPage.qml:77
+#: ../qml/pages/person/PersonDetailsPage.qml:94
+msgid "Name"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:192
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:118
+#: ../qml/pages/meeting/EditMeetingPage.qml:170
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:172
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:175
+#: ../qml/pages/person/AddPersonPage.qml:107
+#: ../qml/pages/person/PersonDetailsPage.qml:132
+msgid "Surname"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:197
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:209
+#: ../qml/pages/meeting/EditMeetingPage.qml:266
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:177
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:180
+msgid "Date"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:197
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:277
+#: ../qml/pages/meeting/EditMeetingPage.qml:320
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:177
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:180
+msgid "Time"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:202
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:179
+#: ../qml/pages/meeting/EditMeetingPage.qml:234
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:182
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:185
+msgid "Place"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:207
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:149
+#: ../qml/pages/meeting/EditMeetingPage.qml:202
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:187
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:190
+msgid "Subject"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:213
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:193
+msgid "Meeting status"
+msgstr ""
+
+#: ../qml/pages/meeting/AllPeopleMeetingFoundDelegate.qml:222
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:202
+#: ../qml/pages/meeting/TodayMeetingFoundDelegate.qml:204
+msgid "(EXPIRED)"
+msgstr ""
+
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:37
+msgid "Create a meeting"
+msgstr ""
+
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:332
+#: ../qml/pages/meeting/EditMeetingPage.qml:374
+#: ../qml/pages/person/AddPersonPage.qml:455
+#: ../qml/pages/person/PersonDetailsPage.qml:494
+#: ../qml/utils/DatabaseImporter.qml:37
+msgid "Note"
+msgstr ""
+
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:362
+msgid "Save"
+msgstr ""
+
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:368
+#: ../qml/pages/meeting/EditMeetingPage.qml:475
+msgid "Can't schedule to a passed date"
+msgstr ""
+
+#: ../qml/pages/meeting/CreateMeetingWithPersonPage.qml:372
+msgid "Save the new meeting ?"
+msgstr ""
+
+#: ../qml/pages/meeting/EditMeetingPage.qml:44
+msgid "Edit meeting"
+msgstr ""
+
+#: ../qml/pages/meeting/EditMeetingPage.qml:50
+msgid "EXPIRED"
+msgstr ""
+
+#: ../qml/pages/meeting/EditMeetingPage.qml:125
+msgid "Change"
+msgstr ""
+
+#: ../qml/pages/meeting/EditMeetingPage.qml:467
+#: ../qml/pages/person/PersonDetailsPage.qml:534
+msgid "Update"
+msgstr ""
+
+#: ../qml/pages/meeting/EditMeetingPage.qml:479
+msgid "Update the meeting ?"
+msgstr ""
+
+#: ../qml/pages/meeting/MeetingWithPersonFoundDelegate.qml:103
+msgid "in the future simply updating the date)"
+msgstr ""
+
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:27
+msgid "Search meetings with anyone"
+msgstr ""
+
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:231
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:237
+msgid "Search"
+msgstr ""
+
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:249
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:254
+#: ../qml/utils/DatabaseImporter.qml:61 ../qml/utils/DatabaseImporter.qml:66
+msgid "Found"
+msgstr ""
+
+#: ../qml/pages/meeting/SearchAnyMeetingPage.qml:249
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:254
+msgid "meeting(s) (in chronological order)"
+msgstr ""
+
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:40
+msgid "Search meeting with"
+msgstr ""
+
+#: ../qml/pages/meeting/SearchMeetingWithPersonPage.qml:198
+msgid "participated meetings"
+msgstr ""
+
+#: ../qml/pages/meeting/TodayMeetingPage.qml:27
+msgid "Today Meeting"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:28
+msgid "Add new person"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:136
+#: ../qml/pages/person/PersonDetailsPage.qml:162
+msgid "Job"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:165
+#: ../qml/pages/person/PersonDetailsPage.qml:192
+msgid "Birthday"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:221
+#: ../qml/pages/person/PersonDetailsPage.qml:249
+msgid "Tax code"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:250
+#: ../qml/pages/person/PersonDetailsPage.qml:280
+msgid "Vat code"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:279
+#: ../qml/pages/person/PersonDetailsPage.qml:310
+msgid "Address"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:308
+#: ../qml/pages/person/PersonDetailsPage.qml:341
+msgid "Phone"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:338
+#: ../qml/pages/person/PersonDetailsPage.qml:372
+msgid "Mobile"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:368
+#: ../qml/pages/person/PersonDetailsPage.qml:403
+msgid "Email"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:397
+#: ../qml/pages/person/PersonDetailsPage.qml:433
+msgid "Skype"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:426
+#: ../qml/pages/person/PersonDetailsPage.qml:463
+msgid "Telegram"
+msgstr ""
+
+#: ../qml/pages/person/AddPersonPage.qml:485
+#: ../qml/pages/person/PeopleListPage.qml:47
+msgid "Add"
+msgstr ""
+
+#: ../qml/pages/person/PeopleListPage.qml:36
+msgid "Help"
+msgstr ""
+
+#: ../qml/pages/person/PeopleListPage.qml:63
+#: ../qml/utils/DatabaseImporter.qml:83
+msgid "Import"
+msgstr ""
+
+#: ../qml/pages/person/PeopleListPage.qml:71
+msgid "Export as CSV"
+msgstr ""
+
+#: ../qml/pages/person/PeopleListPage.qml:80
+msgid "Settings"
+msgstr ""
+
+#: ../qml/pages/person/PeopleListPage.qml:158
+msgid "Filter by surname"
+msgstr ""
+
+#: ../qml/pages/person/PeopleListPage.qml:190
+msgid "Total people found"
+msgstr ""
+
+#: ../qml/pages/person/PeopleListPage.qml:202
+msgid "Global Agenda Meetings"
+msgstr ""
+
+#: ../qml/pages/person/PeopleListPage.qml:246
+#: ../qml/pages/person/PeopleListPage.qml:269
+msgid "Today"
+msgstr ""
+
+#: ../qml/pages/person/PersonDetailsPage.qml:46
+msgid "Person details"
+msgstr ""
+
+#: ../qml/pages/person/PersonDetailsPage.qml:538
+msgid "Confirm the update ?"
+msgstr ""
+
+#: ../qml/pages/person/PersonDetailsPage.qml:548
+msgid "Delete person AND his meetings ?"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:14
+msgid "Select item type(s) to remove"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:14
+msgid "(there is NO restore)"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:26 ../qml/utils/DatabaseExporter.qml:30
+msgid "People"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:39 ../qml/utils/DatabaseExporter.qml:38
+msgid "Meetings"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:69 ../qml/utils/DatabaseExporter.qml:77
+msgid "Please, select an option"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:85
+msgid "Deletion executed successfully"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:85
+msgid "Deleted"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:85
+msgid "pepole and"
+msgstr ""
+
+#: ../qml/utils/DataBaseEraser.qml:85
+msgid "meetings"
+msgstr ""
+
+#: ../qml/utils/DatabaseExporter.qml:17
+msgid "Export as CSV file"
+msgstr ""
+
+#: ../qml/utils/DatabaseExporter.qml:18
+msgid "to"
+msgstr ""
+
+#: ../qml/utils/DatabaseExporter.qml:60
+msgid "Export"
+msgstr ""
+
+#: ../qml/utils/DatabaseExporter.qml:94
+msgid "OK, saved as: "
+msgstr ""
+
+#: ../qml/utils/DatabaseImporter.qml:16
+msgid "To import data from old versions 1.0 and 1.1 visit"
+msgstr ""
+
+#: ../qml/utils/DatabaseImporter.qml:30
+msgid "No contacts found (First installation ?)"
+msgstr ""
+
+#: ../qml/utils/DatabaseImporter.qml:37
+msgid "an import was already done"
+msgstr ""
+
+#: ../qml/utils/DatabaseImporter.qml:37
+msgid "If redone you can have duplicated"
+msgstr ""
+
+#: ../qml/utils/DatabaseImporter.qml:47
+msgid "<a href=\"%1\">http://iutility.blogspot.it/2016/11/MyPeople.html</a>"
+msgstr ""
+
+#: ../qml/utils/DatabaseImporter.qml:61 ../qml/utils/DatabaseImporter.qml:66
+msgid "Contact(s) from"
+msgstr ""
+
+#: ../qml/utils/DatabaseImporter.qml:133
+msgid "OK, succesfully imported"
+msgstr ""
+
+#: ../qml/utils/DatabaseImporter.qml:133
+msgid "contacts"
 msgstr ""
 
 #: MyPeople.desktop.in.h:1
